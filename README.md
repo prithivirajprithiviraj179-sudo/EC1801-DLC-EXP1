@@ -30,6 +30,7 @@ endmodule
 
 
 ## TestBench Program
+
 module tb;
     reg A, B;
     wire F;
@@ -62,10 +63,8 @@ endmodule
 
 
 
-
-
     
-## Truth
+## Truth Table
  
 <img width="795" height="311" alt="image" src="https://github.com/user-attachments/assets/dd4ba5b9-016b-4ae5-a693-f309c60c4c0e" />
 
@@ -117,7 +116,8 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-![image alt](https://github.com/eniyapriyan12-sys/EC1801-DLC-EXP1/blob/c8fc65d189d6d3d478e1f30daf8b2b6d991f96e5/Screenshot%202026-11-02%20111706.png)
+<img width="1600" height="876" alt="image" src="https://github.com/user-attachments/assets/2ac6090f-f1d2-4c11-b807-aceea14bf99f" />
+
 
 
 
@@ -140,3 +140,4 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 Result
 Thus, the Boolean function was minimized, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
+
